@@ -1,0 +1,62 @@
+[
+  {
+    "id": "madoka-reedit",
+    "titulo": "Madoka × Shaman — Mágica e Ilusão",
+    "categoria": "mmv",
+    "youtubeId": "C2TC90L7Pb8",
+    "descricao": {
+      "pt": "Remake/reedit de MMV: Madoka e Shaman ao som de Mágica e Ilusão.",
+      "en": "MMV remake/reedit: Madoka and Shaman cut to Mágica e Ilusão."
+    }
+  },
+  {
+    "id": "here-goes-nothing",
+    "titulo": "here goes nothing",
+    "categoria": "edit",
+    "youtubeId": "YqV5pCoVAow",
+    "descricao": {
+      "pt": "Edit pessoal, sem comissão — estudo de ritmo e atmosfera.",
+      "en": "Personal edit, no commission — a study in rhythm and atmosphere."
+    }
+  },
+  {
+    "id": "post-instagram-comissao",
+    "titulo": "Post Instagram — Comissão",
+    "categoria": "motion",
+    "youtubeId": "syIz26JKod0",
+    "descricao": {
+      "pt": "Peça comissionada para Instagram, com motion design e tipografia.",
+      "en": "Commissioned Instagram piece with motion design and typography."
+    }
+  },
+  {
+    "id": "documentario-educacional",
+    "titulo": "Documentário Educacional",
+    "categoria": "edit",
+    "youtubeId": "ROJBhEC95t4",
+    "descricao": {
+      "pt": "Edição de documentário educacional — narrativa, ritmo e pesquisa visual.",
+      "en": "Educational documentary edit — narrative, pacing and visual research."
+    }
+  },
+  {
+    "id": "mmv-teste-efeitos",
+    "titulo": "MMV — Teste de Efeitos",
+    "categoria": "mmv",
+    "youtubeId": "1yYsf8E9c3E",
+    "descricao": {
+      "pt": "MMV experimental — bancada de testes de efeitos e transições novas.",
+      "en": "Experimental MMV — a test bench for new effects and transitions."
+    }
+  },
+  {
+    "id": "kinaru-video-editado",
+    "titulo": "Kinaru — Vídeo Editado",
+    "categoria": "edit",
+    "youtubeId": "OTiXcuuwK4A",
+    "descricao": {
+      "pt": "Edição completa pra um vídeo do canal Kinaru — cortes, ritmo e timing cômico.",
+      "en": "Full edit for a video on the Kinaru channel — cuts, pacing and comedic timing."
+    }
+  }
+]
