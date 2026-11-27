@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://edzinxyz.netlify.app/sitemap.xml
