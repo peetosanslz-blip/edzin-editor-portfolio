@@ -38,7 +38,7 @@
 
 ## 🎬 Sobre o projeto
 
-**Edzin's Basement** é o portfólio pessoal de **Edzin**, editor de vídeo focado em **MMV** (Multi Music Video), **motion design** e **edição autoral**.
+**Edzin's Basement** é o portfólio pessoal de **Edzin**, editor de vídeo focado em **MMV** (Manga Music Video), **motion design** e **edição autoral**.
 
 O site é uma *single page* (uma página só, com rolagem por seções). Ele reúne os trabalhos do editor, conta quem ele é e oferece canais de contato para freelas, collabs e comissões.
 
